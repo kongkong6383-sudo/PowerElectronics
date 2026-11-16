@@ -8,8 +8,8 @@ Since GitHub does not allow me to upload files bigger than 25 MB / more than 1 G
 
 ## Contents
 
-- [Courses and seminars](#academic-courses)
-- [Power electronics and SMPS design](#power-electronics-and-smps-design)
+- [Courses and seminars](#courses-and-seminars)
+- [Power electronics and SMPS websites](#power-electronics-and-smps-websites)
 - [Vendors resources](#vendors-resources)
 - [Selected topics](#selected-topics)
 - [SPICE](#spice)
@@ -85,7 +85,7 @@ Since GitHub does not allow me to upload files bigger than 25 MB / more than 1 G
 	- [High power inverters](https://www.youtube.com/watch?v=1j66w_MjIoE&list=PLgAewX7Ap4xgnBO6U34XOnYOsjG9YA-OL)
 
 - :tv: [Electronic Minds course](https://www.youtube.com/playlist?list=PLQIwWfuIEc-BmlhaFoTIR_Z81YyHZmVrv)
-- :tv: [Robert Bolanos](https://www.youtube.com/@RobertBolanos/videos) - 
+- :tv: [Robert Bolanos](https://www.youtube.com/@RobertBolanos/videos)
 
 
 ## Power electronics and SMPS websites
@@ -305,18 +305,18 @@ Since GitHub does not allow me to upload files bigger than 25 MB / more than 1 G
 ## News
 :globe_with_meridians: **External links**:
 
- - http://www.bodospower.com/default.aspx
-https://www.edn.com/
-https://eepower.com/
-https://www.eeworldonline.com/
-https://www.eetimes.com/
-https://www.eeweb.com/
-https://www.electronicdesign.com/
-https://spectrum.ieee.org/
-http://www.powerelectronics.com/
-https://www.powerelectronicsnews.com/
-http://www.powerguru.org/
-https://www.powerelectronictips.com/
+- <http://www.bodospower.com/default.aspx>
+- <https://www.edn.com/>
+- <https://eepower.com/>
+- <https://www.eeworldonline.com/>
+- <https://www.eetimes.com/>
+- <https://www.eeweb.com/>
+- <https://www.electronicdesign.com/>
+- <https://spectrum.ieee.org/>
+- <http://www.powerelectronics.com/>
+- <https://www.powerelectronicsnews.com/>
+- <http://www.powerguru.org/>
+- <https://www.powerelectronictips.com/>
 
 ## Tools
 :globe_with_meridians: **External links**:

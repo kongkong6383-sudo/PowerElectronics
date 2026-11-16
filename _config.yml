@@ -1,1 +1,18 @@
-theme: jekyll-theme-dinky
+# Power Electronics resources — styled to match gaetanolongo.github.io.
+# No remote theme: layout, CSS and fonts live in this repo.
+title: "Power Electronics and SMPS: free resources"
+description: "A curated list of freely available courses, books, application notes, tools and websites on power electronics and switched-mode power supplies."
+url: "https://gaetanolongo.github.io"
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# README.md is the page; give it the layout without needing front matter.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
