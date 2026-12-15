@@ -326,6 +326,7 @@ Since GitHub does not allow me to upload files bigger than 25 MB / more than 1 G
 - [PressureDrop](http://www.pressure-drop.online/) - Useful for liquid cooling pipe sizing 
 - [Okawa Electric design](http://sim.okawa-denshi.jp/en/) - Several design utilities, including one for filter design
 - [Precharge calculator](https://www.sensata.com/calculator/precharge) - Useful for a quick precharge resistor estimation
+- [PCB Conductor Spacing Calculator](https://tovior.com/resources/pcb-creepage-and-clearance-calculator/) - Free IPC-2221B Table 6-1 functional spacing estimates from peak voltage and conductor type; does not calculate safety clearance or creepage.
 - :tv: Python
 	- [Python for Control Engineering](https://www.youtube.com/watch?v=Hxx0k752LBA&list=WL&index=9)
 	- [Mastering Python Libraries](https://www.youtube.com/playlist?list=PLkdGijFCNuVm4IfZlsZPEt4fPJHfl-0g5) - 5 videos playlist about NumPy, SciPy, Matplotlib, SymPy and Python Image segmentation 
